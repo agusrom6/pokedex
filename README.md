@@ -17,7 +17,8 @@ El objetivo principal fue practicar el consumo de APIs externas y mostrar inform
 El proyecto busca demostrar el **uso de una API REST** dentro de una aplicación React, aplicando buenas prácticas de diseño y componentes reutilizables.
 
 ## 🖼️ Vista previa
-![preview]()
+
+<img width="1920" height="1440" alt="pokeapi" src="https://github.com/user-attachments/assets/efa20785-79a9-4e31-946a-b9d0026d6635" />
 
 ## 🔗 Demo
 👉 [Ver Proyecto en Vercel]()
