@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Pokemon";
+  src: url("./assets/fonts/PokemonSolid.ttf") format("truetype");
+}
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* background-color: #fdfdfd;
+  background-image: radial-gradient(#f7f7f7 1px, transparent 1px); */
+  background-size: 20px 20px;;
+  font-family: Arial, sans-serif;
+   background: linear-gradient(to bottom, #0D1B2A, #1B263B);
+    background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+                      linear-gradient(to bottom, #0D1B2A, #1B263B);
+    background-size: 28px 28px, auto;
+    background-position: center;
+  
+}
+.pokemon-title {
+  font-family: "Pokemon", sans-serif;
+  text-shadow: 4px 4px #1100fa;
+}
