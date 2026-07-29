@@ -1,26 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Pokemon", sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --color-pk-dark: #111111;
+  --color-pk-dark-2: #171717;
+  --color-pk-dark-3: #1E1E1E;
+  --color-pk-dark-4: #252525;
+  --color-pk-gold: #E8D65B;
+  --color-pk-gold-hover: #f0e87a;
+  --color-pk-glow: rgba(232, 214, 91, 0.3);
+  --color-pk-glow-subtle: rgba(232, 214, 91, 0.15);
+  --color-pk-border: rgba(232, 214, 91, 0.2);
+
+  --shadow-glow: 0 0 15px var(--color-pk-glow-subtle);
+  --shadow-glow-lg: 0 0 30px var(--color-pk-glow);
+  --shadow-glow-sm: 0 0 8px var(--color-pk-glow-subtle);
+
+  --animate-fade-in: fade-in 0.4s ease-out;
+  --animate-fade-in-up: fade-in-up 0.5s ease-out;
+  --animate-glow-pulse: glow-pulse 2s ease-in-out infinite;
+}
+
 @font-face {
   font-family: "Pokemon";
   src: url("./assets/fonts/PokemonSolid.ttf") format("truetype");
 }
 
-@import "tailwindcss";
-
 body {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  /* background-color: #fdfdfd;
-  background-image: radial-gradient(#f7f7f7 1px, transparent 1px); */
-  background-size: 20px 20px;;
-  font-family: Arial, sans-serif;
-   background: linear-gradient(to bottom, #0D1B2A, #1B263B);
-    background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
-                      linear-gradient(to bottom, #0D1B2A, #1B263B);
-    background-size: 28px 28px, auto;
-    background-position: center;
-  
+  background-color: #111111;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: center center;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  color: #ffffff;
+  min-height: 100vh;
 }
-.pokemon-title {
-  font-family: "Pokemon", sans-serif;
-  text-shadow: 4px 4px #1100fa;
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 8px var(--color-pk-glow-subtle); }
+  50% { box-shadow: 0 0 20px var(--color-pk-glow); }
 }
