@@ -1,31 +1,50 @@
-# PokéAPI React App
+# Pokédex
 
-Este proyecto es una aplicación web desarrollada con **React** y **Tailwind CSS**, que consume la API pública de **[PokéAPI](https://pokeapi.co/)**.  
-El objetivo principal fue practicar el consumo de APIs externas y mostrar información dinámica de los Pokémon de forma atractiva y organizada.
+Aplicación web moderna con React y Tailwind CSS que consume la PokéAPI para explorar Pokémon con una interfaz oscura estilo Pokédex futurista.
 
-## 🚀 Tecnologías utilizadas
-- ⚛️ **React** – Librería para construir la interfaz de usuario.
-- 🎨 **Tailwind CSS** – Framework CSS para estilos rápidos y responsivos.
-- 🌐 **PokéAPI** – API REST gratuita con datos detallados de Pokémon.
+## Tecnologías
 
-## 🎯 Funcionalidades
-- Búsqueda por nombre de Pokémon.
-- Visualización de imagen, número y tipos.
-- Diseño responsive y moderno con hover animations.
+- **React** – UI con hooks y componentes funcionales
+- **Tailwind CSS v4** – Estilos utilitarios con tema personalizado
+- **PokéAPI** – API REST con datos de Pokémon
+- **Intersection Observer** – Scroll infinito nativo sin librerías externas
 
-## 💡 Objetivo
-El proyecto busca demostrar el **uso de una API REST** dentro de una aplicación React, aplicando buenas prácticas de diseño y componentes reutilizables.
+## Funcionalidades
 
-## 🖼️ Vista previa
+- **Scroll infinito** – Carga automática en lotes de 50 al alcanzar el final de la página
+- **Búsqueda** – Filtrado instantáneo por nombre sobre todos los Pokémon cargados
+- **Filtro por tipo** – Botones horizontales con 18 tipos + opción "all"
+- **Skeletons** – Estado de carga inicial con placeholders animados
+- **Manejo de errores** – Mensaje amigable con botón de reintento
+- **Diseño responsive** – Grilla adaptable: 1 columna mobile hasta 6 columnas en pantallas grandes
 
-<img width="1920" height="1440" alt="pokeapi" src="https://github.com/user-attachments/assets/efa20785-79a9-4e31-946a-b9d0026d6635" />
+## Estilo
 
-## 🔗 Demo
-👉 [Ver Proyecto en Vercel]()
+- Tema oscuro (#111) con grilla sutil de fondo
+- Acento amarillo dorado (#E8D65B) con efectos de glow
+- Tarjetas con bordes dorados, esquinas redondeadas (16px) y hover con escala + glow
+- Tipografía Inter + fuente display Pokémon en el título
+- Animaciones suaves: fade-in, glow pulse, hover transitions
 
----
+## Arquitectura
 
-## 🧠 Aprendizajes
-- Manejo de estados y efectos con `useState` y `useEffect`.
-- Consumo de API REST con `fetch`.
-- Estilos modernos y responsivos con Tailwind.
+```
+src/
+├── hooks/
+│   └── usePokemonInfinite.js   # Hook de fetching con scroll infinito
+├── components/
+│   ├── PokemonCard.jsx          # Tarjeta individual con skeleton
+│   └── Search.jsx               # Buscador con glow en focus
+├── App.jsx                      # Layout, filtros, grilla, observer
+├── index.css                    # Tema, animaciones, grid background
+└── main.jsx                     # Entry point
+```
+
+## Scripts
+
+```bash
+npm run dev      # Entorno de desarrollo
+npm run build    # Build de producción
+npm run preview  # Preview del build
+npm run lint     # ESLint
+```
